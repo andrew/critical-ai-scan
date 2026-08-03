@@ -1,0 +1,1586 @@
+{
+  "generated_at": "2026-07-30T19:55:52Z",
+  "period": {
+    "from": "2025-07-30T00:00:00Z",
+    "to": "2026-07-29T23:59:59Z"
+  },
+  "coverage": {
+    "critical_packages": 8605,
+    "candidate_repositories": 5707,
+    "repositories_scanned": 5682,
+    "repositories_unavailable": 25,
+    "repositories_with_commits": 3533,
+    "repositories_with_validated_signals": 687,
+    "excluded_repositories": [
+      "https://github.com/base/base"
+    ]
+  },
+  "methodology": {
+    "source": "packages.ecosyste.ms critical packages mapped to their GitHub repositories",
+    "history": "temporary filtered bare clones of each current default branch",
+    "unit": "default-branch commits grouped by committer timestamp",
+    "merges": "excluded",
+    "headline": "commits carrying a validated explicit AI identity, co-author, Assisted-By, or tool-attribution signal",
+    "does_not_measure": "all AI use, lines of code, or undisclosed assistance",
+    "git_notes": "not fetched",
+    "ecosystem_totals": "overlap when one repository publishes to more than one ecosystem"
+  },
+  "overall": {
+    "commits": 589798,
+    "validated": 17279,
+    "validated_share": 0.029296470995154273,
+    "redmonk_compatible": 15045,
+    "redmonk_share": 0.025508733498587653,
+    "marked": 17380,
+    "share": 0.02946771606550039,
+    "autonomous": 4651,
+    "coauthored": 10417,
+    "validated_assisted_trailer": 2212,
+    "tool_attribution": 66,
+    "overlap": 26,
+    "autonomous_agent_only": 4625,
+    "declared_assistance_only": 12628,
+    "autonomous_and_declared_assistance": 26
+  },
+  "h1_2026": {
+    "commits": 308354,
+    "validated": 12720,
+    "validated_share": 0.041251289102784465,
+    "redmonk_compatible": 11002,
+    "redmonk_share": 0.03567977065321027,
+    "marked": 12780,
+    "share": 0.041445870655156085,
+    "autonomous": 3066,
+    "coauthored": 7953,
+    "validated_assisted_trailer": 1693,
+    "tool_attribution": 57,
+    "overlap": 19,
+    "autonomous_agent_only": 3047,
+    "declared_assistance_only": 9654,
+    "autonomous_and_declared_assistance": 19
+  },
+  "by_month": {
+    "2025-07": {
+      "commits": 3476,
+      "validated": 25,
+      "validated_share": 0.007192174913693901,
+      "redmonk_compatible": 25,
+      "redmonk_share": 0.007192174913693901,
+      "marked": 25,
+      "share": 0.007192174913693901,
+      "autonomous": 23,
+      "coauthored": 2,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 23,
+      "declared_assistance_only": 2,
+      "autonomous_and_declared_assistance": 0,
+      "partial": true
+    },
+    "2025-08": {
+      "commits": 43923,
+      "validated": 211,
+      "validated_share": 0.00480386130273433,
+      "redmonk_compatible": 209,
+      "redmonk_share": 0.004758327072376659,
+      "marked": 215,
+      "share": 0.004894929763449673,
+      "autonomous": 177,
+      "coauthored": 32,
+      "validated_assisted_trailer": 2,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 177,
+      "declared_assistance_only": 34,
+      "autonomous_and_declared_assistance": 0,
+      "partial": false
+    },
+    "2025-09": {
+      "commits": 48582,
+      "validated": 208,
+      "validated_share": 0.004281421102465934,
+      "redmonk_compatible": 208,
+      "redmonk_share": 0.004281421102465934,
+      "marked": 213,
+      "share": 0.004384339878967519,
+      "autonomous": 163,
+      "coauthored": 45,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 163,
+      "declared_assistance_only": 45,
+      "autonomous_and_declared_assistance": 0,
+      "partial": false
+    },
+    "2025-10": {
+      "commits": 50541,
+      "validated": 563,
+      "validated_share": 0.011139470924595872,
+      "redmonk_compatible": 562,
+      "redmonk_share": 0.011119685008211155,
+      "marked": 566,
+      "share": 0.011198828673750025,
+      "autonomous": 472,
+      "coauthored": 90,
+      "validated_assisted_trailer": 1,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 472,
+      "declared_assistance_only": 91,
+      "autonomous_and_declared_assistance": 0,
+      "partial": false
+    },
+    "2025-11": {
+      "commits": 42646,
+      "validated": 430,
+      "validated_share": 0.01008300895746377,
+      "redmonk_compatible": 430,
+      "redmonk_share": 0.01008300895746377,
+      "marked": 430,
+      "share": 0.01008300895746377,
+      "autonomous": 329,
+      "coauthored": 101,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 329,
+      "declared_assistance_only": 101,
+      "autonomous_and_declared_assistance": 0,
+      "partial": false
+    },
+    "2025-12": {
+      "commits": 39266,
+      "validated": 303,
+      "validated_share": 0.0077165996027097235,
+      "redmonk_compatible": 302,
+      "redmonk_share": 0.007691132277288239,
+      "marked": 308,
+      "share": 0.007843936229817144,
+      "autonomous": 205,
+      "coauthored": 98,
+      "validated_assisted_trailer": 1,
+      "tool_attribution": 0,
+      "overlap": 1,
+      "autonomous_agent_only": 204,
+      "declared_assistance_only": 98,
+      "autonomous_and_declared_assistance": 1,
+      "partial": false
+    },
+    "2026-01": {
+      "commits": 44833,
+      "validated": 699,
+      "validated_share": 0.015591193986572391,
+      "redmonk_compatible": 691,
+      "redmonk_share": 0.01541275399817099,
+      "marked": 703,
+      "share": 0.015680413980773092,
+      "autonomous": 359,
+      "coauthored": 334,
+      "validated_assisted_trailer": 8,
+      "tool_attribution": 0,
+      "overlap": 2,
+      "autonomous_agent_only": 357,
+      "declared_assistance_only": 340,
+      "autonomous_and_declared_assistance": 2,
+      "partial": false
+    },
+    "2026-02": {
+      "commits": 45873,
+      "validated": 1444,
+      "validated_share": 0.03147821158415626,
+      "redmonk_compatible": 1403,
+      "redmonk_share": 0.030584439648595033,
+      "marked": 1445,
+      "share": 0.03150001089965775,
+      "autonomous": 610,
+      "coauthored": 793,
+      "validated_assisted_trailer": 37,
+      "tool_attribution": 5,
+      "overlap": 0,
+      "autonomous_agent_only": 610,
+      "declared_assistance_only": 834,
+      "autonomous_and_declared_assistance": 0,
+      "partial": false
+    },
+    "2026-03": {
+      "commits": 56782,
+      "validated": 2919,
+      "validated_share": 0.05140713606424571,
+      "redmonk_compatible": 2633,
+      "redmonk_share": 0.04637032862526857,
+      "marked": 2922,
+      "share": 0.05145996970871051,
+      "autonomous": 605,
+      "coauthored": 2030,
+      "validated_assisted_trailer": 290,
+      "tool_attribution": 5,
+      "overlap": 2,
+      "autonomous_agent_only": 603,
+      "declared_assistance_only": 2314,
+      "autonomous_and_declared_assistance": 2,
+      "partial": false
+    },
+    "2026-04": {
+      "commits": 52043,
+      "validated": 2517,
+      "validated_share": 0.048363852967738215,
+      "redmonk_compatible": 1975,
+      "redmonk_share": 0.0379493880060719,
+      "marked": 2519,
+      "share": 0.04840228272774436,
+      "autonomous": 683,
+      "coauthored": 1294,
+      "validated_assisted_trailer": 529,
+      "tool_attribution": 24,
+      "overlap": 4,
+      "autonomous_agent_only": 679,
+      "declared_assistance_only": 1834,
+      "autonomous_and_declared_assistance": 4,
+      "partial": false
+    },
+    "2026-05": {
+      "commits": 52447,
+      "validated": 2400,
+      "validated_share": 0.04576048201041051,
+      "redmonk_compatible": 1961,
+      "redmonk_share": 0.03739012717600625,
+      "marked": 2425,
+      "share": 0.04623715369801895,
+      "autonomous": 489,
+      "coauthored": 1476,
+      "validated_assisted_trailer": 441,
+      "tool_attribution": 3,
+      "overlap": 4,
+      "autonomous_agent_only": 485,
+      "declared_assistance_only": 1911,
+      "autonomous_and_declared_assistance": 4,
+      "partial": false
+    },
+    "2026-06": {
+      "commits": 56376,
+      "validated": 2741,
+      "validated_share": 0.0486199801333901,
+      "redmonk_compatible": 2339,
+      "redmonk_share": 0.04148928622108699,
+      "marked": 2766,
+      "share": 0.04906343124733929,
+      "autonomous": 320,
+      "coauthored": 2026,
+      "validated_assisted_trailer": 388,
+      "tool_attribution": 20,
+      "overlap": 7,
+      "autonomous_agent_only": 313,
+      "declared_assistance_only": 2421,
+      "autonomous_and_declared_assistance": 7,
+      "partial": false
+    },
+    "2026-07": {
+      "commits": 53010,
+      "validated": 2819,
+      "validated_share": 0.053178645538577624,
+      "redmonk_compatible": 2307,
+      "redmonk_share": 0.043520090548953026,
+      "marked": 2843,
+      "share": 0.05363139030371628,
+      "autonomous": 216,
+      "coauthored": 2096,
+      "validated_assisted_trailer": 515,
+      "tool_attribution": 9,
+      "overlap": 6,
+      "autonomous_agent_only": 210,
+      "declared_assistance_only": 2603,
+      "autonomous_and_declared_assistance": 6,
+      "partial": true
+    }
+  },
+  "by_ecosystem": {
+    "cargo": {
+      "commits": 30620,
+      "validated": 601,
+      "validated_share": 0.019627694317439583,
+      "redmonk_compatible": 579,
+      "redmonk_share": 0.018909209666884388,
+      "marked": 601,
+      "share": 0.019627694317439583,
+      "autonomous": 298,
+      "coauthored": 281,
+      "validated_assisted_trailer": 22,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 298,
+      "declared_assistance_only": 303,
+      "autonomous_and_declared_assistance": 0
+    },
+    "cocoapods": {
+      "commits": 13581,
+      "validated": 16,
+      "validated_share": 0.0011781164862675797,
+      "redmonk_compatible": 16,
+      "redmonk_share": 0.0011781164862675797,
+      "marked": 16,
+      "share": 0.0011781164862675797,
+      "autonomous": 0,
+      "coauthored": 16,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 16,
+      "autonomous_and_declared_assistance": 0
+    },
+    "conda": {
+      "commits": 144227,
+      "validated": 4781,
+      "validated_share": 0.03314913296400813,
+      "redmonk_compatible": 3128,
+      "redmonk_share": 0.021688033447274088,
+      "marked": 4882,
+      "share": 0.033849417931455274,
+      "autonomous": 83,
+      "coauthored": 3045,
+      "validated_assisted_trailer": 1679,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 83,
+      "declared_assistance_only": 4698,
+      "autonomous_and_declared_assistance": 0
+    },
+    "cpan": {
+      "commits": 2622,
+      "validated": 14,
+      "validated_share": 0.005339435545385202,
+      "redmonk_compatible": 14,
+      "redmonk_share": 0.005339435545385202,
+      "marked": 14,
+      "share": 0.005339435545385202,
+      "autonomous": 2,
+      "coauthored": 12,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 2,
+      "declared_assistance_only": 12,
+      "autonomous_and_declared_assistance": 0
+    },
+    "go": {
+      "commits": 34117,
+      "validated": 1048,
+      "validated_share": 0.030717823958730253,
+      "redmonk_compatible": 716,
+      "redmonk_share": 0.02098660491836914,
+      "marked": 1048,
+      "share": 0.030717823958730253,
+      "autonomous": 108,
+      "coauthored": 609,
+      "validated_assisted_trailer": 327,
+      "tool_attribution": 22,
+      "overlap": 3,
+      "autonomous_agent_only": 105,
+      "declared_assistance_only": 940,
+      "autonomous_and_declared_assistance": 3
+    },
+    "hackage": {
+      "commits": 4466,
+      "validated": 136,
+      "validated_share": 0.03045230631437528,
+      "redmonk_compatible": 133,
+      "redmonk_share": 0.029780564263322883,
+      "marked": 136,
+      "share": 0.03045230631437528,
+      "autonomous": 120,
+      "coauthored": 13,
+      "validated_assisted_trailer": 3,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 120,
+      "declared_assistance_only": 16,
+      "autonomous_and_declared_assistance": 0
+    },
+    "hex": {
+      "commits": 3458,
+      "validated": 51,
+      "validated_share": 0.014748409485251591,
+      "redmonk_compatible": 51,
+      "redmonk_share": 0.014748409485251591,
+      "marked": 51,
+      "share": 0.014748409485251591,
+      "autonomous": 0,
+      "coauthored": 51,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 51,
+      "autonomous_and_declared_assistance": 0
+    },
+    "julia": {
+      "commits": 682,
+      "validated": 51,
+      "validated_share": 0.0747800586510264,
+      "redmonk_compatible": 51,
+      "redmonk_share": 0.0747800586510264,
+      "marked": 51,
+      "share": 0.0747800586510264,
+      "autonomous": 6,
+      "coauthored": 45,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 6,
+      "declared_assistance_only": 45,
+      "autonomous_and_declared_assistance": 0
+    },
+    "maven": {
+      "commits": 100539,
+      "validated": 1612,
+      "validated_share": 0.016033579009140733,
+      "redmonk_compatible": 1530,
+      "redmonk_share": 0.015217975114134813,
+      "marked": 1612,
+      "share": 0.016033579009140733,
+      "autonomous": 151,
+      "coauthored": 1379,
+      "validated_assisted_trailer": 79,
+      "tool_attribution": 3,
+      "overlap": 0,
+      "autonomous_agent_only": 151,
+      "declared_assistance_only": 1461,
+      "autonomous_and_declared_assistance": 0
+    },
+    "npm": {
+      "commits": 87357,
+      "validated": 3252,
+      "validated_share": 0.03722655310965349,
+      "redmonk_compatible": 3211,
+      "redmonk_share": 0.036757214647938914,
+      "marked": 3252,
+      "share": 0.03722655310965349,
+      "autonomous": 773,
+      "coauthored": 2451,
+      "validated_assisted_trailer": 41,
+      "tool_attribution": 0,
+      "overlap": 13,
+      "autonomous_agent_only": 760,
+      "declared_assistance_only": 2479,
+      "autonomous_and_declared_assistance": 13
+    },
+    "nuget": {
+      "commits": 41523,
+      "validated": 2842,
+      "validated_share": 0.06844399489439587,
+      "redmonk_compatible": 2842,
+      "redmonk_share": 0.06844399489439587,
+      "marked": 2842,
+      "share": 0.06844399489439587,
+      "autonomous": 2696,
+      "coauthored": 154,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 8,
+      "autonomous_agent_only": 2688,
+      "declared_assistance_only": 146,
+      "autonomous_and_declared_assistance": 8
+    },
+    "packagist": {
+      "commits": 37267,
+      "validated": 643,
+      "validated_share": 0.017253870716719886,
+      "redmonk_compatible": 602,
+      "redmonk_share": 0.01615370166635361,
+      "marked": 643,
+      "share": 0.017253870716719886,
+      "autonomous": 176,
+      "coauthored": 426,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 41,
+      "overlap": 0,
+      "autonomous_agent_only": 176,
+      "declared_assistance_only": 467,
+      "autonomous_and_declared_assistance": 0
+    },
+    "pub": {
+      "commits": 10633,
+      "validated": 18,
+      "validated_share": 0.0016928430358318443,
+      "redmonk_compatible": 18,
+      "redmonk_share": 0.0016928430358318443,
+      "marked": 18,
+      "share": 0.0016928430358318443,
+      "autonomous": 7,
+      "coauthored": 11,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 7,
+      "declared_assistance_only": 11,
+      "autonomous_and_declared_assistance": 0
+    },
+    "pypi": {
+      "commits": 124641,
+      "validated": 3206,
+      "validated_share": 0.025721873219887517,
+      "redmonk_compatible": 3109,
+      "redmonk_share": 0.024943638128705644,
+      "marked": 3206,
+      "share": 0.025721873219887517,
+      "autonomous": 225,
+      "coauthored": 2885,
+      "validated_assisted_trailer": 95,
+      "tool_attribution": 3,
+      "overlap": 2,
+      "autonomous_agent_only": 223,
+      "declared_assistance_only": 2981,
+      "autonomous_and_declared_assistance": 2
+    },
+    "rubygems": {
+      "commits": 40889,
+      "validated": 1467,
+      "validated_share": 0.035877619897772016,
+      "redmonk_compatible": 1461,
+      "redmonk_share": 0.035730881166083785,
+      "marked": 1467,
+      "share": 0.035877619897772016,
+      "autonomous": 86,
+      "coauthored": 1375,
+      "validated_assisted_trailer": 6,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 86,
+      "declared_assistance_only": 1381,
+      "autonomous_and_declared_assistance": 0
+    },
+    "swiftpm": {
+      "commits": 5873,
+      "validated": 88,
+      "validated_share": 0.014983824280606163,
+      "redmonk_compatible": 88,
+      "redmonk_share": 0.014983824280606163,
+      "marked": 88,
+      "share": 0.014983824280606163,
+      "autonomous": 8,
+      "coauthored": 80,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 8,
+      "declared_assistance_only": 80,
+      "autonomous_and_declared_assistance": 0
+    }
+  },
+  "concentration": {
+    "top_10_validated_commits": 7043,
+    "top_10_share": 0.4076046067480757
+  },
+  "repository_distribution": {
+    "repositories_with_commits": 3533,
+    "repositories_with_validated_signals": 687,
+    "repositories_with_validated_signals_share": 0.19445230682139825,
+    "median_share_all_active": 0.0,
+    "median_share_signal_positive": 0.043478260869565216,
+    "p90_share_all_active": 0.040706752499657675,
+    "p95_share_all_active": 0.12690660651825636,
+    "repositories_at_or_above_5_percent": 332,
+    "repositories_at_or_above_10_percent": 222
+  },
+  "nuget_without_microsoft_managed_owners": {
+    "excluded_github_owners": [
+      "aspnet",
+      "azure",
+      "azuread",
+      "dotnet",
+      "microsoft",
+      "nuget"
+    ],
+    "original": {
+      "repositories": 74,
+      "repositories_with_commits": 63,
+      "commits": 41523,
+      "validated": 2842,
+      "validated_share": 0.06844399489439587,
+      "autonomous": 2696,
+      "coauthored": 154,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "autonomous_agent_only": 2688,
+      "declared_assistance_only": 146,
+      "autonomous_and_declared_assistance": 8
+    },
+    "remaining": {
+      "repositories": 49,
+      "repositories_with_commits": 41,
+      "commits": 14283,
+      "validated": 126,
+      "validated_share": 0.008821676118462508,
+      "autonomous": 62,
+      "coauthored": 64,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "autonomous_agent_only": 62,
+      "declared_assistance_only": 64,
+      "autonomous_and_declared_assistance": 0
+    },
+    "excluded_validated_findings_share": 0.9556650246305419
+  },
+  "top_tools_as_declared": [
+    {
+      "tool": "Claude Code",
+      "commits": 9895
+    },
+    {
+      "tool": "GitHub Copilot (agent)",
+      "commits": 4624
+    },
+    {
+      "tool": "Cursor",
+      "commits": 687
+    },
+    {
+      "tool": "Claude Opus 4.6",
+      "commits": 304
+    },
+    {
+      "tool": "Claude",
+      "commits": 275
+    },
+    {
+      "tool": "Copilot",
+      "commits": 197
+    },
+    {
+      "tool": "Claude Opus 4.7",
+      "commits": 187
+    },
+    {
+      "tool": "OpenAI Codex",
+      "commits": 110
+    },
+    {
+      "tool": "Codex",
+      "commits": 87
+    },
+    {
+      "tool": "Claude:claude-Opus-4-8",
+      "commits": 83
+    },
+    {
+      "tool": "Openai:gpt-5.5",
+      "commits": 83
+    },
+    {
+      "tool": "Claude Sonnet 4.6",
+      "commits": 62
+    },
+    {
+      "tool": "Gemini",
+      "commits": 62
+    },
+    {
+      "tool": "Claude Opus 4.8",
+      "commits": 61
+    },
+    {
+      "tool": "Antigravity",
+      "commits": 39
+    },
+    {
+      "tool": "AI",
+      "commits": 33
+    },
+    {
+      "tool": "Opencode:Opus 4.6",
+      "commits": 30
+    },
+    {
+      "tool": "ClaudeCode:claude-Fable-5",
+      "commits": 29
+    },
+    {
+      "tool": "Claude:claude-Sonnet-4-6",
+      "commits": 22
+    },
+    {
+      "tool": "Claude-Opus-4.6",
+      "commits": 21
+    },
+    {
+      "tool": "Cursor / Claude-4.6-Opus-High",
+      "commits": 20
+    },
+    {
+      "tool": "Cursor / Claude-Opus-4.7-Thinking-Xhigh",
+      "commits": 19
+    },
+    {
+      "tool": "ClaudeCode:claude-Opus-4.8",
+      "commits": 18
+    },
+    {
+      "tool": "Claude Sonnet 4.5",
+      "commits": 17
+    },
+    {
+      "tool": "EntireIO",
+      "commits": 14
+    },
+    {
+      "tool": "GitHub Copilot",
+      "commits": 13
+    },
+    {
+      "tool": "Claude Opus",
+      "commits": 11
+    },
+    {
+      "tool": "OpenCode",
+      "commits": 11
+    },
+    {
+      "tool": "Opencode/Opus 4.6",
+      "commits": 9
+    },
+    {
+      "tool": "Claude Fable 5",
+      "commits": 8
+    }
+  ],
+  "top_repositories": [
+    {
+      "url": "https://github.com/llvm/llvm-project",
+      "ecosystems": [
+        "conda"
+      ],
+      "package_count": 4,
+      "dependent_repos_max": 810,
+      "source_head": "056dae16f7d219f0dc943828dccd6cc3773d2674",
+      "commits": 43874,
+      "validated": 1351,
+      "validated_share": 0.03079272462050417,
+      "redmonk_compatible": 420,
+      "redmonk_share": 0.00957286775766969,
+      "marked": 1419,
+      "share": 0.032342617495555455,
+      "autonomous": 0,
+      "coauthored": 420,
+      "validated_assisted_trailer": 951,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 1351,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/dotnet/runtime",
+      "ecosystems": [
+        "nuget"
+      ],
+      "package_count": 14,
+      "dependent_repos_max": 10,
+      "source_head": "3965f5ce78a5ff61b3a870031a0d8836f9db2848",
+      "commits": 5868,
+      "validated": 955,
+      "validated_share": 0.16274710293115202,
+      "redmonk_compatible": 955,
+      "redmonk_share": 0.16274710293115202,
+      "marked": 955,
+      "share": 0.16274710293115202,
+      "autonomous": 944,
+      "coauthored": 14,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 3,
+      "autonomous_agent_only": 941,
+      "declared_assistance_only": 11,
+      "autonomous_and_declared_assistance": 3
+    },
+    {
+      "url": "https://github.com/harfbuzz/harfbuzz",
+      "ecosystems": [
+        "conda"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 466,
+      "source_head": "df5ce0d587ca4f3b6d35364be3a66bd9bfe7f04f",
+      "commits": 1979,
+      "validated": 799,
+      "validated_share": 0.40373926225366347,
+      "redmonk_compatible": 400,
+      "redmonk_share": 0.20212228398180898,
+      "marked": 799,
+      "share": 0.40373926225366347,
+      "autonomous": 0,
+      "coauthored": 400,
+      "validated_assisted_trailer": 400,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 799,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/storybookjs/storybook",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 19,
+      "dependent_repos_max": 66174,
+      "source_head": "49205b2a308193c27cd55897d17ebd48ff8faebb",
+      "commits": 8033,
+      "validated": 758,
+      "validated_share": 0.09436076185733848,
+      "redmonk_compatible": 758,
+      "redmonk_share": 0.09436076185733848,
+      "marked": 758,
+      "share": 0.09436076185733848,
+      "autonomous": 251,
+      "coauthored": 507,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 251,
+      "declared_assistance_only": 507,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/pandas-dev/pandas",
+      "ecosystems": [
+        "conda",
+        "pypi"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 310870,
+      "source_head": "f99a26ac934e5227e57f9d4797f13284981431ad",
+      "commits": 2189,
+      "validated": 680,
+      "validated_share": 0.31064412973960714,
+      "redmonk_compatible": 680,
+      "redmonk_share": 0.31064412973960714,
+      "marked": 680,
+      "share": 0.31064412973960714,
+      "autonomous": 1,
+      "coauthored": 679,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 1,
+      "declared_assistance_only": 679,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/dotnet/roslyn",
+      "ecosystems": [
+        "nuget"
+      ],
+      "package_count": 5,
+      "dependent_repos_max": null,
+      "source_head": "677eb5a8bf8a431b3ec0bf33c2d1fba5dc8b8060",
+      "commits": 5772,
+      "validated": 590,
+      "validated_share": 0.10221760221760222,
+      "redmonk_compatible": 590,
+      "redmonk_share": 0.10221760221760222,
+      "marked": 590,
+      "share": 0.10221760221760222,
+      "autonomous": 577,
+      "coauthored": 14,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 1,
+      "autonomous_agent_only": 576,
+      "declared_assistance_only": 13,
+      "autonomous_and_declared_assistance": 1
+    },
+    {
+      "url": "https://github.com/getsentry/sentry-javascript",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 6,
+      "dependent_repos_max": 77165,
+      "source_head": "fa8babbdfcf3987d6de20f6f1f093e4ebf67a6ee",
+      "commits": 2750,
+      "validated": 541,
+      "validated_share": 0.19672727272727272,
+      "redmonk_compatible": 541,
+      "redmonk_share": 0.19672727272727272,
+      "marked": 541,
+      "share": 0.19672727272727272,
+      "autonomous": 6,
+      "coauthored": 536,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 1,
+      "autonomous_agent_only": 5,
+      "declared_assistance_only": 535,
+      "autonomous_and_declared_assistance": 1
+    },
+    {
+      "url": "https://github.com/azure/azure-sdk-for-net",
+      "ecosystems": [
+        "nuget"
+      ],
+      "package_count": 5,
+      "dependent_repos_max": null,
+      "source_head": "c1c06c18022bdc52f768075a7612c9fbba79d60d",
+      "commits": 4862,
+      "validated": 491,
+      "validated_share": 0.10098724804607158,
+      "redmonk_compatible": 491,
+      "redmonk_share": 0.10098724804607158,
+      "marked": 491,
+      "share": 0.10098724804607158,
+      "autonomous": 475,
+      "coauthored": 17,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 1,
+      "autonomous_agent_only": 474,
+      "declared_assistance_only": 16,
+      "autonomous_and_declared_assistance": 1
+    },
+    {
+      "url": "https://github.com/chardet/chardet",
+      "ecosystems": [
+        "conda",
+        "pypi"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 284023,
+      "source_head": "5ce9c2d4a55ed5d8bf682b6bc799eac8966a8262",
+      "commits": 666,
+      "validated": 476,
+      "validated_share": 0.7147147147147147,
+      "redmonk_compatible": 476,
+      "redmonk_share": 0.7147147147147147,
+      "marked": 476,
+      "share": 0.7147147147147147,
+      "autonomous": 0,
+      "coauthored": 476,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 476,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/ruby/rubygems",
+      "ecosystems": [
+        "rubygems"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 225927,
+      "source_head": "aee0bfd7afc179e7b7050c74384186a8f3d9a735",
+      "commits": 1262,
+      "validated": 402,
+      "validated_share": 0.3185419968304279,
+      "redmonk_compatible": 399,
+      "redmonk_share": 0.3161648177496038,
+      "marked": 402,
+      "share": 0.3185419968304279,
+      "autonomous": 13,
+      "coauthored": 386,
+      "validated_assisted_trailer": 3,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 13,
+      "declared_assistance_only": 389,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/jetbrains/kotlin",
+      "ecosystems": [
+        "maven"
+      ],
+      "package_count": 7,
+      "dependent_repos_max": 277638,
+      "source_head": "4258db6a7bcd0d93e21e2f21860a7e387e900ff6",
+      "commits": 13170,
+      "validated": 340,
+      "validated_share": 0.025816249050873197,
+      "redmonk_compatible": 340,
+      "redmonk_share": 0.025816249050873197,
+      "marked": 340,
+      "share": 0.025816249050873197,
+      "autonomous": 0,
+      "coauthored": 340,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 340,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/microsoft/testfx",
+      "ecosystems": [
+        "nuget"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": null,
+      "source_head": "81ce4fad9c326c529865b4b7ac54303afce51938",
+      "commits": 2811,
+      "validated": 286,
+      "validated_share": 0.10174315190323728,
+      "redmonk_compatible": 286,
+      "redmonk_share": 0.10174315190323728,
+      "marked": 286,
+      "share": 0.10174315190323728,
+      "autonomous": 254,
+      "coauthored": 35,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 3,
+      "autonomous_agent_only": 251,
+      "declared_assistance_only": 32,
+      "autonomous_and_declared_assistance": 3
+    },
+    {
+      "url": "https://github.com/go-git/go-git",
+      "ecosystems": [
+        "go"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 13417,
+      "source_head": "cf4d91c78c3248aae6b65f86c5810166bfb334c2",
+      "commits": 731,
+      "validated": 269,
+      "validated_share": 0.3679890560875513,
+      "redmonk_compatible": 12,
+      "redmonk_share": 0.016415868673050615,
+      "marked": 269,
+      "share": 0.3679890560875513,
+      "autonomous": 3,
+      "coauthored": 9,
+      "validated_assisted_trailer": 259,
+      "tool_attribution": 12,
+      "overlap": 2,
+      "autonomous_agent_only": 1,
+      "declared_assistance_only": 266,
+      "autonomous_and_declared_assistance": 2
+    },
+    {
+      "url": "https://github.com/microsoft/windows-rs",
+      "ecosystems": [
+        "cargo"
+      ],
+      "package_count": 11,
+      "dependent_repos_max": 56593,
+      "source_head": "ccbed80c0a8095765fae435ba5a2570f45de8f54",
+      "commits": 694,
+      "validated": 264,
+      "validated_share": 0.3804034582132565,
+      "redmonk_compatible": 264,
+      "redmonk_share": 0.3804034582132565,
+      "marked": 264,
+      "share": 0.3804034582132565,
+      "autonomous": 264,
+      "coauthored": 0,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 264,
+      "declared_assistance_only": 0,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/huggingface/huggingface_hub",
+      "ecosystems": [
+        "pypi"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 15445,
+      "source_head": "69689f0d04eafc7df66c24b6a24a099b43237a93",
+      "commits": 726,
+      "validated": 226,
+      "validated_share": 0.31129476584022037,
+      "redmonk_compatible": 225,
+      "redmonk_share": 0.30991735537190085,
+      "marked": 226,
+      "share": 0.31129476584022037,
+      "autonomous": 0,
+      "coauthored": 225,
+      "validated_assisted_trailer": 1,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 226,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch",
+      "ecosystems": [
+        "conda",
+        "pypi"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 92053,
+      "source_head": "786b0e553cb7a9c926690f087a4220cef544ed4b",
+      "commits": 17263,
+      "validated": 197,
+      "validated_share": 0.011411689741064705,
+      "redmonk_compatible": 196,
+      "redmonk_share": 0.011353762381973005,
+      "marked": 197,
+      "share": 0.011411689741064705,
+      "autonomous": 3,
+      "coauthored": 193,
+      "validated_assisted_trailer": 1,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 3,
+      "declared_assistance_only": 194,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/nrwl/nx",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 19290,
+      "source_head": "820a3a6aaad26184c2b8fbe296b45fcf4512e7c3",
+      "commits": 2787,
+      "validated": 192,
+      "validated_share": 0.0688912809472551,
+      "redmonk_compatible": 192,
+      "redmonk_share": 0.0688912809472551,
+      "marked": 192,
+      "share": 0.0688912809472551,
+      "autonomous": 23,
+      "coauthored": 171,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 2,
+      "autonomous_agent_only": 21,
+      "declared_assistance_only": 169,
+      "autonomous_and_declared_assistance": 2
+    },
+    {
+      "url": "https://github.com/cypress-io/cypress",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 126733,
+      "source_head": "c8a5ba93cc25d4c3edc1d7d2c247b62e2f410a92",
+      "commits": 1372,
+      "validated": 191,
+      "validated_share": 0.1392128279883382,
+      "redmonk_compatible": 191,
+      "redmonk_share": 0.1392128279883382,
+      "marked": 191,
+      "share": 0.1392128279883382,
+      "autonomous": 8,
+      "coauthored": 190,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 7,
+      "autonomous_agent_only": 1,
+      "declared_assistance_only": 183,
+      "autonomous_and_declared_assistance": 7
+    },
+    {
+      "url": "https://github.com/pyca/cryptography",
+      "ecosystems": [
+        "conda",
+        "pypi"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 131580,
+      "source_head": "95018ffcdbbc510fd92fc872e3a3e80aa6e58596",
+      "commits": 1837,
+      "validated": 182,
+      "validated_share": 0.09907457811649428,
+      "redmonk_compatible": 182,
+      "redmonk_share": 0.09907457811649428,
+      "marked": 182,
+      "share": 0.09907457811649428,
+      "autonomous": 0,
+      "coauthored": 182,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 182,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/vercel/next.js",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 5,
+      "dependent_repos_max": 345645,
+      "source_head": "7e01f56f5b7b236dd8457f3248c28bec7ac5f84d",
+      "commits": 4951,
+      "validated": 179,
+      "validated_share": 0.036154312260149465,
+      "redmonk_compatible": 179,
+      "redmonk_share": 0.036154312260149465,
+      "marked": 179,
+      "share": 0.036154312260149465,
+      "autonomous": 3,
+      "coauthored": 177,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 1,
+      "autonomous_agent_only": 2,
+      "declared_assistance_only": 176,
+      "autonomous_and_declared_assistance": 1
+    },
+    {
+      "url": "https://github.com/apache/thrift",
+      "ecosystems": [
+        "cargo",
+        "go",
+        "maven",
+        "rubygems"
+      ],
+      "package_count": 4,
+      "dependent_repos_max": 31925,
+      "source_head": "64601a5650e85c7f1cddb8ff34199fcc2a8492ea",
+      "commits": 626,
+      "validated": 176,
+      "validated_share": 0.28115015974440893,
+      "redmonk_compatible": 176,
+      "redmonk_share": 0.28115015974440893,
+      "marked": 176,
+      "share": 0.28115015974440893,
+      "autonomous": 5,
+      "coauthored": 171,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 5,
+      "declared_assistance_only": 171,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/openssl/openssl",
+      "ecosystems": [
+        "conda"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 3674,
+      "source_head": "0ffaa24c6148514fa77f76a48ae48852df7be9e7",
+      "commits": 2841,
+      "validated": 171,
+      "validated_share": 0.06019007391763464,
+      "redmonk_compatible": 44,
+      "redmonk_share": 0.015487504399859204,
+      "marked": 171,
+      "share": 0.06019007391763464,
+      "autonomous": 0,
+      "coauthored": 44,
+      "validated_assisted_trailer": 127,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 171,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/pnpm/pnpm",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 2954,
+      "source_head": "2a40b48dabef5a9aa0bd1248708b5b25a1622969",
+      "commits": 2327,
+      "validated": 166,
+      "validated_share": 0.07133648474430597,
+      "redmonk_compatible": 166,
+      "redmonk_share": 0.07133648474430597,
+      "marked": 166,
+      "share": 0.07133648474430597,
+      "autonomous": 2,
+      "coauthored": 164,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 2,
+      "declared_assistance_only": 164,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/datadog/dd-trace-rb",
+      "ecosystems": [
+        "rubygems"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 408,
+      "source_head": "65e0620f9007bcdf1af7b7d6421502b9897cca4a",
+      "commits": 2768,
+      "validated": 155,
+      "validated_share": 0.0559971098265896,
+      "redmonk_compatible": 155,
+      "redmonk_share": 0.0559971098265896,
+      "marked": 155,
+      "share": 0.0559971098265896,
+      "autonomous": 0,
+      "coauthored": 155,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 155,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/dotnet/aspnetcore",
+      "ecosystems": [
+        "nuget"
+      ],
+      "package_count": 31,
+      "dependent_repos_max": null,
+      "source_head": "9c53fc0ec24fad7d6da7ed4d85d393d207e6c04d",
+      "commits": 1511,
+      "validated": 149,
+      "validated_share": 0.0986101919258769,
+      "redmonk_compatible": 149,
+      "redmonk_share": 0.0986101919258769,
+      "marked": 149,
+      "share": 0.0986101919258769,
+      "autonomous": 147,
+      "coauthored": 2,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 147,
+      "declared_assistance_only": 2,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/quarkusio/quarkus",
+      "ecosystems": [
+        "maven"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 6320,
+      "source_head": "7851d418e68280bb0a0a0000232cb8afd000fff8",
+      "commits": 4217,
+      "validated": 147,
+      "validated_share": 0.03485890443443206,
+      "redmonk_compatible": 105,
+      "redmonk_share": 0.024899217453165756,
+      "marked": 147,
+      "share": 0.03485890443443206,
+      "autonomous": 1,
+      "coauthored": 104,
+      "validated_assisted_trailer": 42,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 1,
+      "declared_assistance_only": 146,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/nodejs/node",
+      "ecosystems": [
+        "conda"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 1249,
+      "source_head": "f9e2fe059734f130717910ddd95d52c9f20c2762",
+      "commits": 2907,
+      "validated": 143,
+      "validated_share": 0.04919160646714826,
+      "redmonk_compatible": 8,
+      "redmonk_share": 0.0027519779841761265,
+      "marked": 143,
+      "share": 0.04919160646714826,
+      "autonomous": 0,
+      "coauthored": 8,
+      "validated_assisted_trailer": 136,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 143,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/azure/azure-sdk-for-js",
+      "ecosystems": [
+        "npm"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 18613,
+      "source_head": "bdebdd04b022b18bc8396846f4de14b486d7ffcf",
+      "commits": 2017,
+      "validated": 141,
+      "validated_share": 0.06990580069410014,
+      "redmonk_compatible": 141,
+      "redmonk_share": 0.06990580069410014,
+      "marked": 141,
+      "share": 0.06990580069410014,
+      "autonomous": 129,
+      "coauthored": 12,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 129,
+      "declared_assistance_only": 12,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/ruby-grape/grape",
+      "ecosystems": [
+        "rubygems"
+      ],
+      "package_count": 1,
+      "dependent_repos_max": 7717,
+      "source_head": "32e481451fb270292a87077af8f24b44d34ac494",
+      "commits": 212,
+      "validated": 126,
+      "validated_share": 0.5943396226415094,
+      "redmonk_compatible": 126,
+      "redmonk_share": 0.5943396226415094,
+      "marked": 126,
+      "share": 0.5943396226415094,
+      "autonomous": 0,
+      "coauthored": 126,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 126,
+      "autonomous_and_declared_assistance": 0
+    },
+    {
+      "url": "https://github.com/apache/airflow",
+      "ecosystems": [
+        "pypi"
+      ],
+      "package_count": 2,
+      "dependent_repos_max": 1554,
+      "source_head": "9f887794ef7ee405cffb6b6a3aeacef3c52724b6",
+      "commits": 8031,
+      "validated": 125,
+      "validated_share": 0.01556468683850081,
+      "redmonk_compatible": 125,
+      "redmonk_share": 0.01556468683850081,
+      "marked": 125,
+      "share": 0.01556468683850081,
+      "autonomous": 0,
+      "coauthored": 125,
+      "validated_assisted_trailer": 0,
+      "tool_attribution": 0,
+      "overlap": 0,
+      "autonomous_agent_only": 0,
+      "declared_assistance_only": 125,
+      "autonomous_and_declared_assistance": 0
+    }
+  ],
+  "redmonk_control": {
+    "article": "https://redmonk.com/sogrady/2026/07/30/writing-open-source/",
+    "period": {
+      "from": "2026-01-01T00:00:00Z",
+      "to": "2026-06-30T23:59:59Z"
+    },
+    "repositories": 15,
+    "non_merge": {
+      "commits": 17323,
+      "redmonk_compatible": 94,
+      "redmonk_share": 0.00542631183975062,
+      "validated": 182,
+      "validated_share": 0.010506263349304393
+    },
+    "including_merges": {
+      "commits": 23346,
+      "redmonk_compatible": 94,
+      "redmonk_share": 0.004026385676347126,
+      "validated": 182,
+      "validated_share": 0.007795768011650818
+    }
+  },
+  "sources": {
+    "critical_packages": "https://packages.ecosyste.ms",
+    "detector": "https://github.com/chaoss/disclosure",
+    "comparison": "https://redmonk.com/sogrady/2026/07/30/writing-open-source/"
+  },
+  "instruction_presence_by_ecosystem": {
+    "cargo": {
+      "repositories_scanned": 570,
+      "repositories_with_instruction_files": 14,
+      "repository_share": 0.02456140350877193
+    },
+    "cocoapods": {
+      "repositories_scanned": 51,
+      "repositories_with_instruction_files": 4,
+      "repository_share": 0.0784313725490196
+    },
+    "conda": {
+      "repositories_scanned": 264,
+      "repositories_with_instruction_files": 32,
+      "repository_share": 0.12121212121212122
+    },
+    "cpan": {
+      "repositories_scanned": 10,
+      "repositories_with_instruction_files": 1,
+      "repository_share": 0.1
+    },
+    "go": {
+      "repositories_scanned": 545,
+      "repositories_with_instruction_files": 32,
+      "repository_share": 0.05871559633027523
+    },
+    "hackage": {
+      "repositories_scanned": 387,
+      "repositories_with_instruction_files": 3,
+      "repository_share": 0.007751937984496124
+    },
+    "hex": {
+      "repositories_scanned": 152,
+      "repositories_with_instruction_files": 6,
+      "repository_share": 0.039473684210526314
+    },
+    "julia": {
+      "repositories_scanned": 173,
+      "repositories_with_instruction_files": 3,
+      "repository_share": 0.017341040462427744
+    },
+    "maven": {
+      "repositories_scanned": 273,
+      "repositories_with_instruction_files": 44,
+      "repository_share": 0.16117216117216118
+    },
+    "npm": {
+      "repositories_scanned": 1578,
+      "repositories_with_instruction_files": 49,
+      "repository_share": 0.031051964512040557
+    },
+    "nuget": {
+      "repositories_scanned": 74,
+      "repositories_with_instruction_files": 30,
+      "repository_share": 0.40540540540540543
+    },
+    "packagist": {
+      "repositories_scanned": 547,
+      "repositories_with_instruction_files": 56,
+      "repository_share": 0.10237659963436929
+    },
+    "pub": {
+      "repositories_scanned": 36,
+      "repositories_with_instruction_files": 6,
+      "repository_share": 0.16666666666666666
+    },
+    "pypi": {
+      "repositories_scanned": 451,
+      "repositories_with_instruction_files": 56,
+      "repository_share": 0.12416851441241686
+    },
+    "rubygems": {
+      "repositories_scanned": 670,
+      "repositories_with_instruction_files": 41,
+      "repository_share": 0.06119402985074627
+    },
+    "swiftpm": {
+      "repositories_scanned": 97,
+      "repositories_with_instruction_files": 8,
+      "repository_share": 0.08247422680412371
+    }
+  }
+}

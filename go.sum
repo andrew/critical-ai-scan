@@ -1,0 +1,4 @@
+github.com/chaoss/disclosure v0.0.0-20260730124854-8c01a4374f52 h1:U9fgEHfKgL6mU51i1UvvY9by01yrHj1rag/1lw+3CvE=
+github.com/chaoss/disclosure v0.0.0-20260730124854-8c01a4374f52/go.mod h1:BYtPNwT2zweLzgUq/eczO1O1R6z6fAT3VJ8GqR0PZWc=
+golang.org/x/text v0.31.0 h1:aC8ghyu4JhP8VojJ2lEHBnochRno1sgL6nEi9WGFGMM=
+golang.org/x/text v0.31.0/go.mod h1:tKRAlv61yKIjGGHX/4tP1LTbc13YSec1pxVEWXzfoeM=

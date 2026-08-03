@@ -1,0 +1,22 @@
+{
+  "article": "https://redmonk.com/sogrady/2026/07/30/writing-open-source/",
+  "period": {
+    "from": "2026-01-01T00:00:00Z",
+    "to": "2026-06-30T23:59:59Z"
+  },
+  "repositories": 15,
+  "non_merge": {
+    "commits": 17323,
+    "redmonk_compatible": 94,
+    "redmonk_share": 0.00542631183975062,
+    "validated": 182,
+    "validated_share": 0.010506263349304393
+  },
+  "including_merges": {
+    "commits": 23346,
+    "redmonk_compatible": 94,
+    "redmonk_share": 0.004026385676347126,
+    "validated": 182,
+    "validated_share": 0.007795768011650818
+  }
+}

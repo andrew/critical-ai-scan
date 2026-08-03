@@ -1,0 +1,15 @@
+https://github.com/tytso/e2fsprogs
+https://github.com/libexpat/libexpat
+https://github.com/json-c/json-c
+https://github.com/lz4/lz4
+https://github.com/madler/zlib
+https://github.com/evanw/esbuild
+https://github.com/babel/babel
+https://github.com/facebook/rocksdb
+https://github.com/espressif/esp-idf
+https://github.com/php/php-src
+https://github.com/openssl/openssl
+https://github.com/facebook/react
+https://github.com/systemd/systemd
+https://github.com/ceph/ceph
+https://github.com/kubernetes/kubernetes
